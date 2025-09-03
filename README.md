@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next Store - E-commerce Product Page
 
-## Getting Started
+Uma aplicação de e-commerce desenvolvida com Next.js que apresenta páginas de produtos, carrinho de compras e API backend integrada.
 
-First, run the development server:
+## 🚀 Funcionalidades
 
+### Página de Produto
+- ✅ Exibição de foto, nome, preço e descrição do produto
+- ✅ Botão "Adicionar ao carrinho" funcional
+- ✅ Simulação visual de preço promocional (preço original riscado)
+- ✅ Design responsivo e profissional
+
+### Carrinho de Compras
+- ✅ Sidebar deslizante com resumo dos produtos
+- ✅ Exibição de produtos, quantidades e subtotal
+- ✅ Funcionalidade para remover itens do carrinho
+- ✅ Contador de itens no ícone do carrinho
+- ✅ Animações suaves de entrada/saída
+
+### Backend/API
+- ✅ `GET /api/products` - Lista todos os produtos disponíveis
+- ✅ `GET /api/products/:id` - Retorna dados detalhados de um produto
+- ✅ `POST /api/cart/add` - Adiciona produto ao carrinho
+- ✅ `GET /api/cart` - Retorna itens do carrinho
+- ✅ `DELETE /api/cart` - Remove itens do carrinho
+
+### Funcionalidades Extras
+- 🏠 Página inicial com catálogo de produtos
+- 🔍 Página 404 personalizada
+- 🎨 Design system consistente com cores customizadas
+- 📱 Interface totalmente responsiva
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Next.js 15** (App Router)
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS** - Estilização
+- **Lucide React** - Ícones
+- **Node.js** - Backend integrado
+
+## 📦 Como Rodar o Projeto Localmente
+
+### Pré-requisitos
+- Node.js 18+ instalado
+- npm, yarn, pnpm ou bun
+
+### Instalação
+
+1. **Clone o repositório:**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <url-do-repositorio>
+cd nextjs-ecommerce-product
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Instale as dependências:**
+```bash
+npm install
+# ou
+yarn install
+# ou
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Execute o servidor de desenvolvimento:**
+```bash
+npm run dev
+# ou
+yarn dev
+# ou
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Abra no navegador:**
+   - Acesse [http://localhost:3000](http://localhost:3000)
 
-## Learn More
+## 📁 Estrutura do Projeto
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # App Router do Next.js
+│   ├── api/               # Endpoints da API
+│   │   ├── products/      # API de produtos
+│   │   └── cart/          # API do carrinho
+│   ├── product/[id]/      # Páginas dinâmicas de produto
+│   ├── globals.css        # Estilos globais
+│   ├── layout.tsx         # Layout principal
+│   ├── page.tsx          # Página inicial
+│   └── not-found.tsx     # Página 404
+├── components/            # Componentes reutilizáveis
+│   ├── ui/               # Componentes de UI
+│   ├── CartSidebar.tsx   # Componente do carrinho
+│   └── header.tsx        # Cabeçalho da aplicação
+├── data/                 # Dados mockados
+│   └── products.ts       # Lista de produtos
+├── lib/                  # Utilitários
+│   └── cart.ts          # Lógica do carrinho
+└── types/               # Definições de tipos TypeScript
+    └── index.ts         # Tipos principais
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Endpoints da API
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Produtos
+- `GET /api/products` - Lista todos os produtos
+- `GET /api/products/:id` - Retorna produto específico
 
-## Deploy on Vercel
+### Carrinho
+- `GET /api/cart` - Retorna itens do carrinho
+- `POST /api/cart/add` - Adiciona item ao carrinho
+- `DELETE /api/cart?productId=:id` - Remove item do carrinho
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Design System
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Cores principais:** Dark Purple (#4C2C69)
+- **Tipografia:** Inter
+- **Componentes:** Cards, botões, sidebar, animações
+
+## 📱 Responsividade
+
+A aplicação é totalmente responsiva e funciona em:
+- 📱 Mobile (320px+)
+- 📱 Tablet (768px+)
+- 💻 Desktop (1024px+)
+
+## 🚀 Deploy
+
+O projeto pode ser facilmente deployado em plataformas como:
+- Vercel (recomendado para Next.js)
+- Netlify
+- Railway
+- Heroku
+
+---
+
+**Desenvolvido com ❤️ para demonstrar habilidades Full Stack com Next.js e TypeScript.**
